@@ -1,0 +1,68 @@
+:root {
+    --blue: #1e90ff;
+    --white: #ffffff;
+    --pink: #E12AFB;
+    --green: #00FF00;
+}
+
+.shopping-cart {
+    background-color: var(--white);
+    border: 2 px solid var(--blue);
+    padding: 20px;
+    max-width: 400px;
+    margin: 50px auto;
+    border-radius: 20px;
+    font-family: sans-serif;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    animation: SlideIn 3s ease-in-out;
+
+}
+
+.shopping-cart h2 {
+    color: var(--blue);
+    text-align: center;
+
+}
+
+.shooping-cart ul {
+    list-style: none;
+    padding: 0;
+}
+
+.shopping-cart li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.shopping-cart img {
+    width: 120px;
+    border-radius: 8px;
+}
+
+.btn-play {
+    display: inline-block;
+    background-color: var(--blue);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-play:hover {
+    background-color: var(--blue);
+}
+
+@keyframes SlideIn {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
